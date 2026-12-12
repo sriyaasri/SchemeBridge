@@ -2,6 +2,9 @@
 
 **Team TRI DIAS · Code Relay 5.0 · AI for Bharat, sub-track 01**
 
+## Demo video
+▶️ [Watch the 3-minute demo](https://www.youtube.com/watch?v=Nrj9fk9u0bU)
+
 SchemeBridge helps people in rural Tamil Nadu find government schemes they may be eligible for, in Tamil, Hindi or English. It asks one simple question at a time and reads each answer back. It explains every result with reasons and tells the person which documents to keep ready. It keeps working without internet. A feature-phone version, **SchemeBridge Lite**, uses the same rules over USSD.
 
 Two principles run through the design:
